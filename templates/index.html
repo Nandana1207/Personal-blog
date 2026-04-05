@@ -1,0 +1,9 @@
+<h1>My Blog</h1>
+<a href="/create">Create Post</a>
+
+{% for post in posts %}
+    <h2>{{ post[1] }}</h2>
+    <p>{{ post[2] }}</p>
+    <a href="/edit/{{ post[0] }}">Edit</a>
+    <a href="/delete/{{ post[0] }}">Delete</a>
+{% endfor %}
